@@ -1,0 +1,35 @@
+spring_1:
+  od_range: [24.60, 25.00]
+  height_range: [10.25, 10.75]
+
+spring_2:
+  od_range: [30.50, 30.90]
+  height_range: [32.00, 33.00]
+
+spring_3:
+  od_range: [33.30, 33.90]
+  height_range: [15.70, 16.10]
+
+spring_4:
+  od_range: [24.60, 25.00]
+  height_range: [10.25, 10.75]
+
+spring_5:
+  od_range: [33.55, 33.85]
+  height_range: [13.60, 14.20]
+
+spring_6:
+  od_range: [11.00, 11.40]
+  height_range: [59.40, 60.00]
+
+spring_7:
+  od_range: [24.60, 25.00]
+  height_range: [8.80, 9.20]
+
+spring_8:
+  od_range: [8.80, 9.20]
+  height_range: [16.10, 16.70]
+
+spring_9:
+  od_range: [8.25, 8.55]
+  height_range: [13.00, 13.50]

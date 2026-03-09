@@ -1,0 +1,30 @@
+camera:
+  index: 0
+  width: 1280
+  height: 720
+
+detection:
+  mode: contour                              # "contour" or "yolo"
+  yolo_model: models/yolo/spring_detector.pt
+  min_area: 500
+  max_area: 200000
+  blur_kernel: 5
+  threshold: 60
+  min_confidence: 0.3
+
+calibration:
+  reference_mm: 25.0                         # known size of calibration object (mm)
+  data_file: data/calibration/calibration.json
+
+inspection:
+  spring_type: auto                          # "auto" or "spring_1" .. "spring_9"
+
+logging:
+  csv_path: data/logs/inspection_log.csv
+  save_failures: true
+  failure_path: data/failed_inspections/
+
+display:
+  window_name: SpringCheck CV
+  show_fps: true
+  show_contours: false
